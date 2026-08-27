@@ -30,4 +30,4 @@ O mapa de rotas desenvolvidas (como o CRUD de usuários e o payload hierárquico
 
 ## 👨‍💻 Autor
 **Elizeu Andrade** 
-Desenvolvedor Back-End | [LinkedIn]() | [Portfólio]()
+Desenvolvedor Back-End | [LinkedIn](https://www.linkedin.com/in/elizeuandrade/) | [Portfólio](https://github.com/ElizeuAndrade01)
