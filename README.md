@@ -17,11 +17,11 @@ Para demonstrar o ciclo completo de desenvolvimento, a documentação foi dividi
 1. 🔗 [Levantamento de Requisitos (Product Discovery)](./REQUIREMENTS.md)
    Personas, Histórias de Usuário e Briefing do projeto.
 2. 🔗 [Concepção e UX (Ecossistema)](./CONCEPTION.md)
-   Papéis de interação e a metáfora de interface ("A Praça").
+   Papéis de interação e a metáfora de interface.
 3. 🔗 [Arquitetura e Engenharia de Dados](./ARCHITECTURE.md)
-   Diagramas MER, Design Patterns do NestJS e a lógica de Comentários Aninhados (Árvore/Matrioska).
+   Diagramas MER, Design Patterns do NestJS e a lógica de Comentários Aninhados.
 4. 🔗 [Endpoints e Output da API (Postman)](./API-ENDPOINTS.md)
-   Exemplos de requisições e respostas do banco de dados (JSON).
+   Exemplos de requisições e respostas do banco de dados.
 
 ## ⚡ Documentação da API (Swagger)
 O mapa de rotas desenvolvidas (como o CRUD de usuários e o payload hierárquico de discussões) está disponível em nosso Swagger base. 
