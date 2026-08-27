@@ -22,6 +22,14 @@ src/
 └── main.ts               # Bootstrap da aplicação
 ```
 
+## 👤 Modelagem de Casos de Uso
+
+Para mapear as interações, permissões e regras de negócio da API, foi elaborado o Diagrama de Casos de Uso. Ele detalha o fluxo de ações permitidas para os três atores principais do ecossistema: Visitante, Voluntário e Coordenador. 
+
+Através dessa modelagem, estruturamos os limites de acesso do sistema, garantindo que funcionalidades de gestão (como aprovar novos usuários, gerenciar informações da ONG ou deletar tópicos irrestritamente) ficassem isoladas para os Coordenadores. Já a participação ativa em eventos (confirmar presença) e a interação no fórum ficam liberadas para os Voluntários cadastrados.
+
+![Diagrama de Casos de Uso](./docs/imgs/AGENTES%20DA%20ALEGRIA%20APP%20-%20DIAGRAMA%20CASOS%20DE%20USO.png)
+
 ## 🗄️ Modelagem do Banco de Dados (MER)
 
 O banco de dados relacional foi modelado estrategicamente para evitar redundância e priorizar o desempenho nas consultas complexas envolvendo eventos, usuários e as interações do fórum.

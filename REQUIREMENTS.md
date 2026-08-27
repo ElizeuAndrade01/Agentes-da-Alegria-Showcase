@@ -30,5 +30,9 @@ Para guiar o desenvolvimento Back-End, as seguintes Histórias de Usuário foram
 
 > **Como** Voluntário, **quero** criar um tópico de discussão **para** iniciar algum debate ou esclarecer dúvidas de uma ação.
 
+## Documentações Referenciadas
+
+Se quiser olhar mais a fundo toda a documentação e processo de desenvolvimento, na pasta **"[docs/pdfs](./docs/pdfs/)"** tem à disponibilidade todos os arquivos gerados ao longo do desenvolvimento desde os briefs e a pré-concepção, levando ao levantamento de requisitos, elaboração dos diagramas de casos de uso e MER para o desenvolvimento até o relatório geral parcial prestado à cadeira de PROJETO na UFC em parceria com a ONG Agentes da Alegria.
+
 ---
 🏠 **[Voltar para o Início](./README.md)** | **[2. Concepção e UX ➡️](./CONCEPTION.md)**
