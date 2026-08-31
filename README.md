@@ -1,3 +1,6 @@
+**To read the English version, click here (Para ler a versão em Inglês, clique aqui):** [SHOWCASE in English](./README.en.md)
+
+
 # 🌟 Agentes da Alegria (Back-End Showcase)
 
 > **Nota:** Este é um repositório *Showcase*. O código-fonte original é privado, mas este espaço documenta toda a engenharia, arquitetura e fluxo de produto desenvolvidos voluntariamente para a ONG Agentes da Alegria.
